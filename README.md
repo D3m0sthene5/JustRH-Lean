@@ -22,7 +22,7 @@ second target is to discharge the landmines one at a time.
 
 ## Status
 
-Statements only, every proof is `sorry`.
+`JustRH.rh_criterion` is proved from the window criterion. The other statements are `sorry`.
 
 | JustRH | Lean declaration | Status |
 |---|---|---|
