@@ -28,7 +28,7 @@ Statements only, every proof is `sorry`.
 |---|---|---|
 | (2.1), the smoothed prime sum $G$ | `JustRH.G` | defined |
 | §2, window criterion | `JustRH.window_criterion` | stated |
-| §2, criterion for RH | `JustRH.rh_criterion` | stated |
+| §2, criterion for RH | `JustRH.rh_criterion` | proved from the window criterion |
 | §2, sparse sampling | `JustRH.sparse_sampling` | stated |
 
 ## Building
