@@ -1,1 +1,1 @@
-import JustRHLean.Basic
+import JustRHLean.Criterion

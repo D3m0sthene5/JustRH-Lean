@@ -1,13 +1,47 @@
 # JustRH-Lean
 
-## GitHub configuration
+A Lean 4 formalization of the manuscript *On Alpöge's Proof of the
+Riemann Hypothesis* by Jimmie Adriazola (Arizona State University),
+the working manuscript `JustRH/main.pdf` in
+[RH-Alpoge-Reconstruction](https://github.com/jimjamzola/RH-Alpoge-Reconstruction).
 
-To set up your new GitHub repository, follow these steps:
+The proof of the Riemann hypothesis is due to Levent Alpöge and Claude,
+and its formal proof was verified in Lean. JustRH is a human-readable
+account along Alpöge's route. It proves the reduction of the Riemann
+hypothesis to an arithmetic bound in full (Part I) and states each step
+of Part II that it does not prove as a *landmine*.
 
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
+## Aim
 
-After following the steps above, you can remove this section from the README file.
+The first target is one Lean theorem whose conclusion is Mathlib's
+`RiemannHypothesis` and whose hypotheses are the landmines of JustRH.
+Each landmine enters as an explicit hypothesis of that theorem, never as
+an `axiom`, so `#print axioms` on the final theorem lists only Lean's
+standard axioms (`propext`, `Classical.choice`, `Quot.sound`). The
+second target is to discharge the landmines one at a time.
+
+## Status
+
+Statements only, every proof is `sorry`.
+
+| JustRH | Lean declaration | Status |
+|---|---|---|
+| (2.1), the smoothed prime sum $G$ | `JustRH.G` | defined |
+| §2, window criterion | `JustRH.window_criterion` | stated |
+| §2, criterion for RH | `JustRH.rh_criterion` | stated |
+| §2, sparse sampling | `JustRH.sparse_sampling` | stated |
+
+## Building
+
+Install Lean with [elan](https://github.com/leanprover/elan), then
+
+~~~
+git clone https://github.com/jimjamzola/JustRH-Lean.git
+cd JustRH-Lean
+lake exe cache get
+lake build
+~~~
+
+`lake exe cache get` downloads the compiled Mathlib, so Mathlib never
+has to be built locally. The build pins the Lean and Mathlib versions in
+`lean-toolchain` and `lakefile.toml`.
