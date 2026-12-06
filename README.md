@@ -22,7 +22,7 @@ second target is to discharge the landmines one at a time.
 
 ## Status
 
-`JustRH.rh_criterion` is proved from the window criterion. The other statements are `sorry`.
+The proofs of the §2 window criterion and sparse sampling still use `sorry`.
 
 | JustRH | Lean declaration | Status |
 |---|---|---|
@@ -30,6 +30,7 @@ second target is to discharge the landmines one at a time.
 | §2, window criterion | `JustRH.window_criterion` | stated |
 | §2, criterion for RH | `JustRH.rh_criterion` | proved from the window criterion |
 | §2, sparse sampling | `JustRH.sparse_sampling` | stated |
+| §3, accounting inequality | [`JustRH.accounting`](JustRHLean/Accounting.lean) | proved from the seven inequalities in the proposition |
 
 ## Building
 
