@@ -1,4 +1,4 @@
-"""Reproduce the 87 upstream Lean modules used for Paper 1."""
+"""Reproduce the upstream Lean modules used for Paper 1."""
 import argparse
 import hashlib
 import json
@@ -20,7 +20,7 @@ def adapt(source, changes):
     for i, line in enumerate(lines):
         if re.match(r"\s*import\s", line):
             last_import = i
-            lines[i] = re.sub(r"^(\s*import\s+)(Formalism\.)", r"\1JustRHLean.Upstream.\2", line)
+            lines[i] = re.sub(r"^(\s*import\s+)(Formalism\.|Development\.)", r"\1JustRHLean.Upstream.\2", line)
     lines.insert(last_import + 1, "\nset_option maxHeartbeats 4000000")
     lines = "\n".join(lines).splitlines(keepends=True)
     # Each edit uses line numbers in the mechanically adapted source.
@@ -31,7 +31,7 @@ def adapt(source, changes):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", type=Path, help="local upstream src directory containing Formalism")
+    parser.add_argument("--source", type=Path, help="local upstream src directory containing Formalism and Development")
     args = parser.parse_args()
     modules = json.loads(MANIFEST.read_text())
     pending = []
