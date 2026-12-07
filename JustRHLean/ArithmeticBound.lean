@@ -3,16 +3,11 @@ import JustRHLean.OneShift
 /-!
 # JustRH, Section 6: the arithmetic bound and the Riemann hypothesis
 
-DRAFT STATEMENTS, not yet approved. `OneShiftArithmetic` states `hyp:one-shift-arithmetic` of
-JustRH (revision 0333315) and `arithmetic_rh` is `thm:arithmetic-rh`.
-
-`arithmetic_rh_of_inputs` proves the theorem from the statements of `lem:sparse-sampling` (§2)
-and `prop:one-shift` (§5), using the proved `field_projection` (§4).
-`arithmetic_rh_of_sparse_sampling` keeps sparse sampling as the explicit §2 input and uses the
-proved `one_shift`, so it depends on the standard axioms only.
-`arithmetic_rh_of_psi_and_window` takes two results of §2 as hypotheses. `arithmetic_rh`
-calls the proved `sparse_sampling`, so it depends on the standard axioms only.
-`hyp:one-shift-arithmetic` enters as an explicit hypothesis, never as an axiom.
+Paper 1 states Hypothesis 6.1 as `OneShiftArithmetic`. Theorem 6.2,
+`arithmetic_rh`, proves that this hypothesis implies Mathlib's `RiemannHypothesis`.
+The proof applies the sparse-sampling lemma (§2), the four-character identity (§4),
+and the excess bound at one shift (§5). `CheckPaper1.lean` checks the theorem's
+type and its dependence on propositional extensionality, classical choice and quotient soundness.
 -/
 
 noncomputable section

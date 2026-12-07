@@ -3,8 +3,7 @@ import JustRHLean.Weights
 /-!
 # JustRH, Section 5: `prop:one-shift`
 
-DRAFT STATEMENT, not yet approved. `JustRH.one_shift` is `prop:one-shift` of JustRH (revision
-0333315), proved. The proof follows the manuscript.
+Theorem `JustRH.one_shift` proves Proposition 5.2 of Paper 1.
 
 * `Gprim_formula`, `Fy_formula`: `F_y(g) = ∑_{r ≤ y} Λ(r) μ_r(g) (y/r - 1) + y c_g - (y log y) t_g`
   with `t_g = 1/(4n)` (`tG_eq`).

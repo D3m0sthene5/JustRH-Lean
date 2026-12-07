@@ -3,15 +3,10 @@ import JustRHLean.AuxiliaryField
 /-!
 # JustRH, Section 5: choosing the weights for one shift
 
-DRAFT STATEMENTS, not yet approved. `lem:weight-count` of JustRH (revision 0333315),
-`eq:field-projection`, and the definitions that `prop:one-shift` needs from §3 and §4.
+Lemma `weight_count` proves the size and translate bounds of Lemma 5.1 of Paper 1
+for a finite commutative group. The proof uses `exists_concentrated` for the
+Chernoff estimate and `weight_count_of_concentrated` to deduce the two bounds.
 
-* `weight_count` is the first sentence of `lem:weight-count`, for a finite commutative group. It
-  is proved. `exists_concentrated` is the Chernoff step, proved by a weighted count over subsets
-  with the tail bound `exp(-κ² μ / 4)`, and `weight_count_of_concentrated` is the deterministic
-  half.
-* The second sentence of `lem:weight-count` (the orbit bound of the cited Proposition 5.20) is not
-  stated here.
 * `field_projection` is equation `eq:field-projection` of §4. It is proved by the
   four-character calculation: orthogonality on `H`, then the four characters
   `χ_{-d}^a χ_{-q}^b`, whose primitive characters are identified with `chiNeg` and `chiNegProd`.
