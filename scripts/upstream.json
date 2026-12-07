@@ -35,14 +35,14 @@
         88,
         1,
         [
-          "    refine Finset.prod_le_prod\u2080 (fun \u03c1 _ => pow_nonneg (by linarith) _) fun \u03c1 h\u03c1 => ?_\n"
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => pow_nonneg (by linarith) _) fun ρ hρ => ?_\n"
         ]
       ],
       [
         99,
         1,
         [
-          "    refine Finset.prod_le_prod\u2080 (fun \u03c1 _ => norm_nonneg _) fun \u03c1 h\u03c1 => ?_\n"
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => norm_nonneg _) fun ρ hρ => ?_\n"
         ]
       ]
     ]
@@ -59,7 +59,7 @@
         92,
         1,
         [
-          "    have hopen : IsOpen {z : \u2102 | 1 < z.re} := isOpen_lt continuous_const Complex.continuous_re\n",
+          "    have hopen : IsOpen {z : ℂ | 1 < z.re} := isOpen_lt continuous_const Complex.continuous_re\n",
           "    filter_upwards [hopen.mem_nhds hs] with z hz\n"
         ]
       ]
@@ -157,18 +157,18 @@
         171,
         12,
         [
-          "  have h\u0393 : DifferentiableAt \u2102 Complex.Gamma w := by\n",
+          "  have hΓ : DifferentiableAt ℂ Complex.Gamma w := by\n",
           "    apply Complex.differentiableAt_Gamma\n",
           "    intro m h\n",
           "    have := congrArg Complex.re h\n",
           "    simp at this\n",
-          "    have hm : (0 : \u211d) \u2264 m := Nat.cast_nonneg m\n",
+          "    have hm : (0 : ℝ) ≤ m := Nat.cast_nonneg m\n",
           "    linarith\n",
-          "  have hexp : DifferentiableAt \u2102 (fun w : \u2102 => Complex.exp (-(Real.pi / 2) * I * w)) w :=\n",
+          "  have hexp : DifferentiableAt ℂ (fun w : ℂ => Complex.exp (-(Real.pi / 2) * I * w)) w :=\n",
           "    (differentiableAt_id.const_mul _).cexp\n",
-          "  have hden : DifferentiableAt \u2102 (fun w : \u2102 => (w + 1) ^ 5) w :=\n",
+          "  have hden : DifferentiableAt ℂ (fun w : ℂ => (w + 1) ^ 5) w :=\n",
           "    (differentiableAt_id.add_const _).pow 5\n",
-          "  have hne : (w + 1) ^ 5 \u2260 0 := by\n",
+          "  have hne : (w + 1) ^ 5 ≠ 0 := by\n",
           "    apply pow_ne_zero\n"
         ]
       ],
@@ -176,7 +176,7 @@
         187,
         0,
         [
-          "  exact (h\u0393.mul hexp).div hden hne\n"
+          "  exact (hΓ.mul hexp).div hden hne\n"
         ]
       ]
     ]
@@ -197,9 +197,9 @@
         32,
         1,
         [
-          "  rw [hld, show (fun w : \u2102 => (w - \u03c1) ^ analyticOrderNatAt f \u03c1 * g w) =\n",
-          "      (fun w : \u2102 => (w - \u03c1) ^ analyticOrderNatAt f \u03c1) * g from rfl,\n",
-          "    logDeriv_mul (f := fun w => (w - \u03c1) ^ analyticOrderNatAt f \u03c1) s hpow hgs (hd.pow _)\n"
+          "  rw [hld, show (fun w : ℂ => (w - ρ) ^ analyticOrderNatAt f ρ * g w) =\n",
+          "      (fun w : ℂ => (w - ρ) ^ analyticOrderNatAt f ρ) * g from rfl,\n",
+          "    logDeriv_mul (f := fun w => (w - ρ) ^ analyticOrderNatAt f ρ) s hpow hgs (hd.pow _)\n"
         ]
       ]
     ]
@@ -216,8 +216,8 @@
         103,
         1,
         [
-          "    rw [h1, show (fun z : \u2102 => (z - 1) * LFunction \u03c7 z) = (fun z : \u2102 => z - 1) * LFunction \u03c7 from rfl,\n",
-          "      logDeriv_mul (f := fun z : \u2102 => z - 1) (g := LFunction \u03c7) s\n"
+          "    rw [h1, show (fun z : ℂ => (z - 1) * LFunction χ z) = (fun z : ℂ => z - 1) * LFunction χ from rfl,\n",
+          "      logDeriv_mul (f := fun z : ℂ => z - 1) (g := LFunction χ) s\n"
         ]
       ]
     ]
@@ -230,7 +230,7 @@
         68,
         1,
         [
-          "        refine Finset.prod_le_prod\u2080 (fun \u03c1 _ => by positivity) fun \u03c1 h\u03c1 => ?_\n"
+          "        refine Finset.prod_le_prod₀ (fun ρ _ => by positivity) fun ρ hρ => ?_\n"
         ]
       ]
     ]
@@ -263,23 +263,23 @@
         75,
         1,
         [
-          "      have h5 := DifferentiableAt.finsetProd (f := fun \u03c1 z => (\u03c6 \u03c1 z) ^ (m \u03c1)) (fun \u03c1 h\u03c1 => (h\u03c6d \u03c1 h\u03c1).pow _)\n"
+          "      have h5 := DifferentiableAt.finsetProd (f := fun ρ z => (φ ρ z) ^ (m ρ)) (fun ρ hρ => (hφd ρ hρ).pow _)\n"
         ]
       ],
       [
         77,
         1,
         [
-          "  rw [show (fun z => (\u220f \u03c1 \u2208 Z, (\u03c6 \u03c1 z) ^ (m \u03c1)) * h z) =\n",
-          "      (fun z => \u220f \u03c1 \u2208 Z, (\u03c6 \u03c1 z) ^ (m \u03c1)) * h from rfl,\n",
-          "    logDeriv_mul (f := fun z => \u220f \u03c1 \u2208 Z, (\u03c6 \u03c1 z) ^ (m \u03c1)) (g := h) (x := s) hP hh hPd hhd]\n"
+          "  rw [show (fun z => (∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) * h z) =\n",
+          "      (fun z => ∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) * h from rfl,\n",
+          "    logDeriv_mul (f := fun z => ∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) (g := h) (x := s) hP hh hPd hhd]\n"
         ]
       ],
       [
         81,
         1,
         [
-          "  rw [show (fun z => \u220f \u03c1 \u2208 Z, (\u03c6 \u03c1 z) ^ (m \u03c1)) = \u220f \u03c1 \u2208 Z, fun z => (\u03c6 \u03c1 z) ^ (m \u03c1) from by\n",
+          "  rw [show (fun z => ∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) = ∏ ρ ∈ Z, fun z => (φ ρ z) ^ (m ρ) from by\n",
           "    funext z; rw [Finset.prod_apply], h6]\n"
         ]
       ]
@@ -309,7 +309,7 @@
         20,
         1,
         [
-          "    have hopen : IsOpen {z : \u2102 | 1 < z.re} := isOpen_lt continuous_const Complex.continuous_re\n",
+          "    have hopen : IsOpen {z : ℂ | 1 < z.re} := isOpen_lt continuous_const Complex.continuous_re\n",
           "    filter_upwards [hopen.mem_nhds hs] with z hz\n"
         ]
       ]
@@ -347,14 +347,14 @@
         110,
         1,
         [
-          "      tendsto_finsetSum _ fun \u03c1 h\u03c1 => tendsto_const_nhds.add\n"
+          "      tendsto_finsetSum _ fun ρ hρ => tendsto_const_nhds.add\n"
         ]
       ],
       [
         125,
         1,
         [
-          "      tendsto_finsetSum _ fun \u03c1 h\u03c1 => tendsto_const_nhds.div (hofR.sub_const \u03c1) (by\n"
+          "      tendsto_finsetSum _ fun ρ hρ => tendsto_const_nhds.div (hofR.sub_const ρ) (by\n"
         ]
       ]
     ]
@@ -404,8 +404,8 @@
         47,
         1,
         [
-          "  have h1 : IsOpen {s : \u2102 | 0 < s.re} := isOpen_lt continuous_const Complex.continuous_re\n",
-          "  have h2 : IsOpen {s : \u2102 | s.re < 1} := isOpen_lt Complex.continuous_re continuous_const\n",
+          "  have h1 : IsOpen {s : ℂ | 0 < s.re} := isOpen_lt continuous_const Complex.continuous_re\n",
+          "  have h2 : IsOpen {s : ℂ | s.re < 1} := isOpen_lt Complex.continuous_re continuous_const\n",
           "  exact h1.inter h2\n"
         ]
       ]
@@ -467,14 +467,14 @@
         86,
         1,
         [
-          "    refine Finset.prod_le_prod\u2080 (fun \u03c1 _ => pow_nonneg (norm_nonneg _) _) ?_\n"
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => pow_nonneg (norm_nonneg _) _) ?_\n"
         ]
       ],
       [
         94,
         1,
         [
-          "    refine Finset.prod_le_prod\u2080 (fun \u03c1 _ => pow_nonneg (by linarith) _) ?_\n"
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => pow_nonneg (by linarith) _) ?_\n"
         ]
       ]
     ]
@@ -540,7 +540,7 @@
         170,
         1,
         [
-          "        obtain \u27e8r, hr, hpr\u27e9 := (Prime.dvd_finsetProd_iff hp.prime _).mp h\n"
+          "        obtain ⟨r, hr, hpr⟩ := (Prime.dvd_finsetProd_iff hp.prime _).mp h\n"
         ]
       ]
     ],
@@ -577,7 +577,7 @@
         12,
         1,
         [
-          "    refine le_trans ?_ (primorial_le_four_pow \u230az\u230b\u208a)\n"
+          "    refine le_trans ?_ (primorial_le_four_pow ⌊z⌋₊)\n"
         ]
       ]
     ],
@@ -752,7 +752,7 @@
         31,
         1,
         [
-          "        apply Finset.prod_le_prod\u2080\n"
+          "        apply Finset.prod_le_prod₀\n"
         ]
       ]
     ],
@@ -790,14 +790,14 @@
         58,
         1,
         [
-          "          \u00b7 exact_mod_cast primorial_le_four_pow (2 * y)\n"
+          "          · exact_mod_cast primorial_le_four_pow (2 * y)\n"
         ]
       ],
       [
         218,
         1,
         [
-          "        \u00b7 exact_mod_cast primorial_le_four_pow y\n"
+          "        · exact_mod_cast primorial_le_four_pow y\n"
         ]
       ]
     ],
@@ -980,7 +980,7 @@
         27,
         1,
         [
-          "        Finset.prod_le_prod\u2080 (fun _ _ => norm_nonneg _) h1\n"
+          "        Finset.prod_le_prod₀ (fun _ _ => norm_nonneg _) h1\n"
         ]
       ]
     ],
@@ -1073,7 +1073,7 @@
         111,
         1,
         [
-          "    refine Finset.prod_le_prod\u2080 (fun _ _ => norm_nonneg _) (fun p hp => ?_)\n"
+          "    refine Finset.prod_le_prod₀ (fun _ _ => norm_nonneg _) (fun p hp => ?_)\n"
         ]
       ]
     ],
@@ -1086,14 +1086,14 @@
         178,
         1,
         [
-          "    apply Finset.prod_le_prod\u2080\n"
+          "    apply Finset.prod_le_prod₀\n"
         ]
       ],
       [
         191,
         1,
         [
-          "    apply Finset.prod_le_prod\u2080\n"
+          "    apply Finset.prod_le_prod₀\n"
         ]
       ]
     ],
@@ -1134,7 +1134,7 @@
         17,
         1,
         [
-          "    (DifferentiableOn.fun_finsetProd fun \u03c1' _ => (differentiableOn_id.sub_const \u03c1').pow _).mul hh\n"
+          "    (DifferentiableOn.fun_finsetProd fun ρ' _ => (differentiableOn_id.sub_const ρ').pow _).mul hh\n"
         ]
       ]
     ],
@@ -1163,8 +1163,8 @@
         55,
         4,
         [
-          "    refine ContinuousOn.div (f := fun _ : \u211d => (1 : \u211d)) (g := fun t : \u211d => t * Real.log t ^ 2) continuousOn_const ?_ ?_\n",
-          "    \u00b7 exact ContinuousOn.mul (continuousOn_id' _)\n",
+          "    refine ContinuousOn.div (f := fun _ : ℝ => (1 : ℝ)) (g := fun t : ℝ => t * Real.log t ^ 2) continuousOn_const ?_ ?_\n",
+          "    · exact ContinuousOn.mul (continuousOn_id' _)\n",
           "        ((Real.continuousOn_log.mono (fun t ht => by simp; linarith [hpos t ht])).pow 2)\n"
         ]
       ],
@@ -1172,14 +1172,14 @@
         115,
         1,
         [
-          "  refine ContinuousOn.div (f := fun t : \u211d => Fm K \u03b8 \u03b2 t) (g := fun t : \u211d => t * Real.log t ^ 2) ?_ ?_ ?_\n"
+          "  refine ContinuousOn.div (f := fun t : ℝ => Fm K θ β t) (g := fun t : ℝ => t * Real.log t ^ 2) ?_ ?_ ?_\n"
         ]
       ],
       [
         122,
         3,
         [
-          "  \u00b7 exact ContinuousOn.mul (continuousOn_id' _)\n",
+          "  · exact ContinuousOn.mul (continuousOn_id' _)\n",
           "      ((Real.continuousOn_log.mono (fun t ht => by simp; linarith [hpos t ht])).pow 2)\n"
         ]
       ]
@@ -1267,7 +1267,7 @@
         199,
         1,
         [
-          "    Continuous.div (f := fun _ : \u211d => (2 : \u211d)) (g := fun u : \u211d => \u03b4 + |u|) continuous_const\n",
+          "    Continuous.div (f := fun _ : ℝ => (2 : ℝ)) (g := fun u : ℝ => δ + |u|) continuous_const\n",
           "      (continuous_const.add continuous_abs)\n"
         ]
       ]
@@ -1299,7 +1299,7 @@
         1,
         [
           "    Continuous.div continuous_const (continuous_const.add continuous_abs)\n",
-          "      (fun x => show (1 / 800 + |x| : \u211d) \u2260 0 by positivity)\n"
+          "      (fun x => show (1 / 800 + |x| : ℝ) ≠ 0 by positivity)\n"
         ]
       ]
     ],
@@ -1333,7 +1333,7 @@
         26,
         1,
         [
-          "        Finset.prod_le_prod\u2080 (fun i _ => mul_nonneg (inv_nonneg.mpr h\u03c1.le) (abs_nonneg _))\n"
+          "        Finset.prod_le_prod₀ (fun i _ => mul_nonneg (inv_nonneg.mpr hρ.le) (abs_nonneg _))\n"
         ]
       ]
     ],
@@ -1375,7 +1375,7 @@
         277,
         1,
         [
-          "          \u00b7 exact Filter.Eventually.of_forall (Set.Ioi_subset_Ioi hV0.le)\n"
+          "          · exact Filter.Eventually.of_forall (Set.Ioi_subset_Ioi hV0.le)\n"
         ]
       ]
     ],
@@ -1426,8 +1426,8 @@
         368,
         2,
         [
-          "      refine ContinuousOn.neg (f := fun t : \u211d => (t ^ 2)\u207b\u00b9) ?_\n",
-          "      refine ContinuousOn.inv\u2080 (f := fun t : \u211d => t ^ 2) (by fun_prop) ?_\n"
+          "      refine ContinuousOn.neg (f := fun t : ℝ => (t ^ 2)⁻¹) ?_\n",
+          "      refine ContinuousOn.inv₀ (f := fun t : ℝ => t ^ 2) (by fun_prop) ?_\n"
         ]
       ]
     ],
@@ -1447,7 +1447,7 @@
         195,
         1,
         [
-          "      have := Real.exp_natCast_mul 8 (x ^ \u03b5)\n"
+          "      have := Real.exp_natCast_mul 8 (x ^ ε)\n"
         ]
       ]
     ],
@@ -1480,7 +1480,7 @@
         246,
         1,
         [
-          "      (Filter.Eventually.of_forall (Set.Ioi_subset_Ioi (by linarith : (0 : \u211d) \u2264 V)))\n"
+          "      (Filter.Eventually.of_forall (Set.Ioi_subset_Ioi (by linarith : (0 : ℝ) ≤ V)))\n"
         ]
       ]
     ],
@@ -1521,21 +1521,21 @@
         48,
         1,
         [
-          "  conv_lhs => rw [\u2190 Nat.prod_factorization_pow_eq_self hn0]\n"
+          "  conv_lhs => rw [← Nat.prod_factorization_pow_eq_self hn0]\n"
         ]
       ],
       [
         51,
         1,
         [
-          "  rw [\u2190 Real.finsetProd_rpow _ _ (fun p _ => by positivity)]\n"
+          "  rw [← Real.finsetProd_rpow _ _ (fun p _ => by positivity)]\n"
         ]
       ],
       [
         84,
         1,
         [
-          "        Finset.prod_le_prod\u2080 (fun p _ => by positivity) hfac\n"
+          "        Finset.prod_le_prod₀ (fun p _ => by positivity) hfac\n"
         ]
       ]
     ],
@@ -1603,7 +1603,7 @@
         25,
         1,
         [
-          "  rw [ArithmeticFunction.mul_apply, Nat.sum_divisorsAntidiagonal' (fun a b => toArithmeticFunction (fun m : \u2115 => \u03c7' (m : ZMod N')) a *\n"
+          "  rw [ArithmeticFunction.mul_apply, Nat.sum_divisorsAntidiagonal' (fun a b => toArithmeticFunction (fun m : ℕ => χ' (m : ZMod N')) a *\n"
         ]
       ]
     ],
@@ -1616,7 +1616,7 @@
         78,
         1,
         [
-          "    logDeriv_fun_prod (f := fun (p : \u2115) (z : \u2102) => 1 - (p : \u2102) ^ (-z))\n"
+          "    logDeriv_fun_prod (f := fun (p : ℕ) (z : ℂ) => 1 - (p : ℂ) ^ (-z))\n"
         ]
       ]
     ],
@@ -1694,7 +1694,7 @@
         1,
         [
           "    filter_upwards [(isOpen_lt continuous_const Complex.continuous_re).mem_nhds\n",
-          "      (show w \u2208 {s : \u2102 | (1 : \u211d) < s.re} from hw)] with s hs\n"
+          "      (show w ∈ {s : ℂ | (1 : ℝ) < s.re} from hw)] with s hs\n"
         ]
       ]
     ],
@@ -1731,21 +1731,21 @@
         70,
         1,
         [
-          "  refine Finset.prod_le_prod\u2080 (fun p _ => norm_nonneg _) fun p _ => ?_\n"
+          "  refine Finset.prod_le_prod₀ (fun p _ => norm_nonneg _) fun p _ => ?_\n"
         ]
       ],
       [
         79,
         1,
         [
-          "  refine Finset.prod_le_prod\u2080 (fun p hp => ?_) fun p hp => ?_\n"
+          "  refine Finset.prod_le_prod₀ (fun p hp => ?_) fun p hp => ?_\n"
         ]
       ],
       [
         91,
         1,
         [
-          "  refine Finset.prod_le_one\u2080 (fun p hp => ?_) fun p hp => ?_\n"
+          "  refine Finset.prod_le_one₀ (fun p hp => ?_) fun p hp => ?_\n"
         ]
       ]
     ],
