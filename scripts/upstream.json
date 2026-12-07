@@ -1,0 +1,522 @@
+{
+  "Formalism/HalfLinks/Statement.lean": {
+    "source": "483b5e42711e9eb57c5f45d6526d1780a20c4783c959603f8c516367cf5eade7",
+    "result": "646e1b4a025e47b3095639567fa90398ad149f4426468d17b99a3769d7d2d0a2"
+  },
+  "Formalism/JacobiWeightFamilies/LFunctionOnePositive.lean": {
+    "source": "8303754d3164982e85d80e3152d8936499c4983b0761807eddab09411a635485",
+    "result": "62af27824d017ca0c5f4ca31ecba3fa0e32322d3710a74f20ba1de5cbd83e3a2"
+  },
+  "Formalism/JacobiWeightFamilies/Statement.lean": {
+    "source": "fb31cc69c4023f09df8fe772478ca51dcf1c2c116ed98dd97ff31dbc15090afc",
+    "result": "849f4ad9ae47741b62edcfe78d32dbe34ebc189eb6d3c28486880b13d780e78d"
+  },
+  "Formalism/LFunctionBounds/LFunctionBoundsProofs/LFunctionEqGOfOneLt.lean": {
+    "source": "a0de79a9a1b6321a3241295dbd5125083ea6ab0172c8789f798c3413ec2007cb",
+    "result": "884b45347f121d06b2e32eca05b9ff49e608af7a9395babd12b554a571fd8fc0"
+  },
+  "Formalism/LFunctionBounds/LFunctionBoundsProofs/LPartialSum.lean": {
+    "source": "b4048c955b1c27abda40dada8a5b9f8e1eeb160f58184a3f5895f4d8714d95a5",
+    "result": "5ed3cde43f92720f0d875f586cb71727e5b174bfff136803d5dc014cbb3d8952"
+  },
+  "Formalism/LFunctionBounds/PositivityBound.lean": {
+    "source": "3dbe3585652c017f2d02800ad8d40bd3564847b6845f659a0eb7dd78266a0085",
+    "result": "0afa57840a8b7e852da2d1d461f2e6c2072cca100e322bc454c417af82f20556"
+  },
+  "Formalism/LFunctionBounds/Statement.lean": {
+    "source": "dfa61cf615914092fcbac4e69a1d67a9ca47464c464e1f652fab65c277198f3f",
+    "result": "2346ee0c6d4f4f88d8feedbe92fcba184e794a5138897157eb17bf0b98aa6a5b"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ExistsLocalZeroExpansionOfBound.lean": {
+    "source": "87179136a09e6f65d5cbf1b3c9cea5916df27cb16f66294411e6356f391be1e5",
+    "result": "f8e7aca1625f5a9b49309e8583acf50e40793b8ca959caa03f5a1eee5a16615a",
+    "edits": [
+      [
+        88,
+        1,
+        [
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => pow_nonneg (by linarith) _) fun ρ hρ => ?_\n"
+        ]
+      ],
+      [
+        99,
+        1,
+        [
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => norm_nonneg _) fun ρ hρ => ?_\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LGrowth.lean": {
+    "source": "cd396940bb4deab7e61fb2504a50cb1e95e993b4c045bb929e0506033c22dff7",
+    "result": "3ba2dad0d10fdaac7669c781bab3790493f23342575e51b7958ef4a97496c648"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LRight.lean": {
+    "source": "45ec16b7324bbd7e8d784faf7e46750bedd52e5646e4367a8d1f320d67aff5cf",
+    "result": "669776cce3a033be29777b9fd8c28bfd0b8e777b0cb65ebd3eb32cfeeec3fc86",
+    "edits": [
+      [
+        92,
+        1,
+        [
+          "    have hopen : IsOpen {z : ℂ | 1 < z.re} := isOpen_lt continuous_const Complex.continuous_re\n",
+          "    filter_upwards [hopen.mem_nhds hs] with z hz\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LandauLocal3.lean": {
+    "source": "7c67995c87b75cd158ad27d00c8b568ddfe4eed6a5f667ec140c1805931e9034",
+    "result": "c50f927dee0d49e0edf3f9c6ac12ea4878cc4aaadcb2e0da4ac88593d905646a"
+  },
+  "Formalism/LandauZeroFreeBounds/LogDerivRegionChiOf.lean": {
+    "source": "8f77b0e113aa4684c5e2af1e4b57edbc9af14ca8da8316b5b35de35f994368b4",
+    "result": "b6bfdf5ec3a8a1e4fa96e9e4f1a8365f6b1def8e02d562e8d27482f0314efff9"
+  },
+  "Formalism/LandauZeroFreeBounds/NoZeroComplexOf.lean": {
+    "source": "9c6b397b521792d5ff504c2ae0c5df4d6a02e2c18b71d6ed0d208e750ab75882",
+    "result": "5ebd099b50bfb414a3e529f11b9e8f3eaae69b1b2ffd97feb04460def5b81358"
+  },
+  "Formalism/LandauZeroFreeBounds/SiegelWalfiszAP.lean": {
+    "source": "ffc6cbe11bad1af708baf3fd708b07343b06f7d5a13fab31a4dd9ea388364192",
+    "result": "66ee841d539ba49fe4accacfa24274c0c175f67d22cc1295522950cc67b51928"
+  },
+  "Formalism/LandauZeroFreeBounds/Statement.lean": {
+    "source": "5cd1f4d8ad1fac62aca7a5ea5fe5e64b35fe4ffe513b76cd34d340445ff12cb6",
+    "result": "58222d382c860cb9483460444d69f2cd64bfa6b336dae49c3b712d556197f044"
+  },
+  "Formalism/PeriodIntegrals/DiscIn.lean": {
+    "source": "27dcb2c4e4a0498da529959adc88f7614c5789010d269bcf920d115929fec20d",
+    "result": "c3e7d42ff93dd1b949f6caffb643c709b8591f1aac82213cf7d51b033ccb15ed"
+  },
+  "Formalism/PeriodIntegrals/ExplicitFormula.lean": {
+    "source": "42c23e43b1e392adabf7f31ae01cd6398c330212479cdc3e7c1b816104cc01c2",
+    "result": "1dd3386fe3bca84f16c95ab787ddc0ebd217d6e739cd2c397fcc360c443c51e5"
+  },
+  "Formalism/PeriodIntegrals/ExplicitFormulaCounts/AnalyticInputs.lean": {
+    "source": "edf9ff0c94abfd1ac577036ce83ae9050872731b23bbc1f47e9274bad188c25c",
+    "result": "c0ee18a1372d396081cab0af73bb55ee8d747bfcc3bef9df1e56f28700f2ac69"
+  },
+  "Formalism/PeriodIntegrals/ExplicitFormulaCounts/ExplicitFormula.lean": {
+    "source": "548946ac21a7b7e01c70951dd4febce8ae323ce35ad7f37da9f7e24e9f8d0179",
+    "result": "32d13a7656243e9d89ced5a66c93a9080d84fbf8f5d67cb897f59a133e34eb54"
+  },
+  "Formalism/PeriodIntegrals/OrbitalBoundsConclusion/ExplicitFormula.lean": {
+    "source": "e7a152aca9404e895beb974ee040d84050ae1ac6a283b6c126078dd267cab568",
+    "result": "cc1c3f0b758610c01fcb30a3b86997b8339aee616d076da5c60b40c89e4243b3"
+  },
+  "Formalism/PeriodIntegrals/OrbitalBoundsConclusion/ZerosWindow.lean": {
+    "source": "48936daaafb7e3f5d6e0b872df34ede662a3f82dee398b4bfacb04cac811d42a",
+    "result": "6eaf743b0060551e11d485360d4aecabe09667d661aea4cad9ba54ee93b0df27"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/Assemble.lean": {
+    "source": "473dedef0fc6c7b3872b0919c99ef317eb5b64f7c4fd383be7c14f2eba2308c3",
+    "result": "e07ec40f49dc50ff6b56ca1d62bbca4a0aba867728c152bba789871019b33bee"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/ContinuousInvSqrt.lean": {
+    "source": "275db5d1ceb246f453e5c87c0d917441819b7fa92c741ad4a69b9b14c719a8f8",
+    "result": "4e64daee5a7be89fd59655b9fbe8964ad3a9d573d5aab835acf2e272f69b58da"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/Contour.lean": {
+    "source": "41118aaa1feb6965962a9713b46244ac0d5361e715fb8b57cad3590041d0755b",
+    "result": "eb4483997b251e3408e071ca04a5814addde887cd1478e255105f64781bc949b"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/ExplicitFormulaFromGluing.lean": {
+    "source": "33f3939b6616f334185268d163c41b12e05940da6de03eb37e13768a9f035ab3",
+    "result": "1e1f3c03bbb9077abf7bfdcec0ae84770361dc51798dd2b1929e2615ee65c17b"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/GoodHeight.lean": {
+    "source": "7235c4e4a0050084204d25a54577e8e75926467c39864c5bda8f53a179b30136",
+    "result": "0d63ea5065d179b358c1663a1fb715905fb27a04552df113a0959ca1e55ca77a"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/GoodHeightExists.lean": {
+    "source": "6021320654ad07c3c1a892b4c187c7a48fa4c79f466b97c0aa8b6b26610e5719",
+    "result": "9602632bdb976236621fac603760372e5dd18597aaa076b73c5661aef47a8795"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/HalfLeNormLentCtr.lean": {
+    "source": "f8f3da9249c1d6e295a1cecc32f742450ea2461d054e812f0d2b0f60bb6d20e8",
+    "result": "db20cbb44a14f72ed02f4a4b336044dd8046cb959e6c96743402a53ee12e73d4"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LGrowthDefs.lean": {
+    "source": "0db8d8efd8ef411b7835016a32ebfe4760bc7cda6e7b719556716eb72adc3ebd",
+    "result": "a46529bc4131d161f3b92424cbceb4fcdbf0b03058828c46f84aa9223dfabdb4"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LGrowthFE.lean": {
+    "source": "b0402aaf983d1c82069deb1e75f4ec828173234e8e18df62eace7caa7a41a7f9",
+    "result": "8f7d2294947f48c299abd22d21ee6ad29051936cd4382bc69b2d7b167e292922"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LGrowthFinal.lean": {
+    "source": "77f18f0655a79cf54f8a9d18423d1ffa6058534fea48bfc145ba9a9ca0bb2704",
+    "result": "03b9fd0dcc0be197013b4eb6d9a49aea7003667c78ce62953feb1828b590fe9d"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LGrowthGamma.lean": {
+    "source": "60778226a4026264304015ff915babcdc576f1be43e87341dec1a70615347d42",
+    "result": "d6eedd1e09d85ada2eea0bc9c8688b6a97635dd209320ab89668bd5cb879e8e3",
+    "edits": [
+      [
+        171,
+        12,
+        [
+          "  have hΓ : DifferentiableAt ℂ Complex.Gamma w := by\n",
+          "    apply Complex.differentiableAt_Gamma\n",
+          "    intro m h\n",
+          "    have := congrArg Complex.re h\n",
+          "    simp at this\n",
+          "    have hm : (0 : ℝ) ≤ m := Nat.cast_nonneg m\n",
+          "    linarith\n",
+          "  have hexp : DifferentiableAt ℂ (fun w : ℂ => Complex.exp (-(Real.pi / 2) * I * w)) w :=\n",
+          "    (differentiableAt_id.const_mul _).cexp\n",
+          "  have hden : DifferentiableAt ℂ (fun w : ℂ => (w + 1) ^ 5) w :=\n",
+          "    (differentiableAt_id.add_const _).pow 5\n",
+          "  have hne : (w + 1) ^ 5 ≠ 0 := by\n",
+          "    apply pow_ne_zero\n"
+        ]
+      ],
+      [
+        187,
+        0,
+        [
+          "  exact (hΓ.mul hexp).div hden hne\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LGrowthMain.lean": {
+    "source": "4909a0f4048ca8ebdc66a4dce6dcc22461963d6628fd9d0f8d9cf9e4ab08f1a3",
+    "result": "11807bed755de9cd91158cccfbb697a71125167fa5ec3dee776400964e38b5ab"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LGrowthZeta.lean": {
+    "source": "460192d144ee159f8153c4c5e30fe58a0a47bc50ed49085bc7062f44eec734b0",
+    "result": "123bbbe652be0298139a06197b65f116eb0f049c1c8e3615dc842297738905e8"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LStructA.lean": {
+    "source": "bd4c669fa33ad429ea34628a0d394b99827f0e36c07d2a20dd18e1e6a320bd80",
+    "result": "04296480e1d10409fd02f5e5da53c4fc7ffc033010b36e1dd6b089256b365b58",
+    "edits": [
+      [
+        32,
+        1,
+        [
+          "  rw [hld, show (fun w : ℂ => (w - ρ) ^ analyticOrderNatAt f ρ * g w) =\n",
+          "      (fun w : ℂ => (w - ρ) ^ analyticOrderNatAt f ρ) * g from rfl,\n",
+          "    logDeriv_mul (f := fun w => (w - ρ) ^ analyticOrderNatAt f ρ) s hpow hgs (hd.pow _)\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LStructB.lean": {
+    "source": "af7491a03cf1b66aa7ab514c86d5349ceffa4de88a24894804408166d35fbac7",
+    "result": "89a0a6f2eff246f929451831f6c0f725d693875a11e547c36497c0b7bba223c6"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LStructC.lean": {
+    "source": "1ae3592f78ad8b4bcdcea6cae6259a27914c9a547e06a379e63f86797bc7179c",
+    "result": "2405f324cedd8e2821d21cf542bc016ac1e8139368e5f59d285d4ca3ded4a178",
+    "edits": [
+      [
+        103,
+        1,
+        [
+          "    rw [h1, show (fun z : ℂ => (z - 1) * LFunction χ z) = (fun z : ℂ => z - 1) * LFunction χ from rfl,\n",
+          "      logDeriv_mul (f := fun z : ℂ => z - 1) (g := LFunction χ) s\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LocalAbstract.lean": {
+    "source": "c90483c91a79de70412c602edbdaf2efb8f78e2ba499df5ae4d6ed5dd622883c",
+    "result": "656faed218d20ff766e486853d8123ecc3c45e1a116a59b68d79d337e05325d7",
+    "edits": [
+      [
+        68,
+        1,
+        [
+          "        refine Finset.prod_le_prod₀ (fun ρ _ => by positivity) fun ρ hρ => ?_\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LocalLemmaOfHelpers.lean": {
+    "source": "b938e85bcbad574eff97cf96646284242053fe3c8fd33719bc9e21d2cdbeea80",
+    "result": "343a194032077fe6b9ebebc8e34f0b33ec9660d60f7621a363a9acf82a34090d"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LocalProofs.lean": {
+    "source": "9a6c4e3492d9c351bed4e165355e8f18eb6f6439673db4c31662f505c476b375",
+    "result": "36443f0f5613f075c3ac5f7381fb70155a3d40b0d9147ca0d33e87a32938639a"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LogDerivBoundOfZeroFree.lean": {
+    "source": "463ddcefb592ee00aa5c7bd14268c8a161288afbbb1ca9c1cabd7538e760d3d0",
+    "result": "2161dcac006fa37970848da6883c831f9bb550e39a5820feb191f49fd1cb9725"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LogDerivBounds.lean": {
+    "source": "8519866ac415ed65d55aacab99d1669496b1dd2108b2757add1546d43c2f5809",
+    "result": "38a91bb78561d34fbae709887f355c4cc7260ec0925215f44e2f32ac789506a9"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/LogWindowLe.lean": {
+    "source": "4e94e888e0a1b01543b642f728904d652882e4be873236bdfe8b4696e7da498f",
+    "result": "0aeeb6dcba7e015704222905d9267304df8907d1e48c36b97fd561d481f3119b"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/NormLogDerivReflLe.lean": {
+    "source": "0e6af9d43220fa030088d6c9f6c045aedef62fabe6863367bed37f1c101d7bbd",
+    "result": "075a4d35d39dd62ad937c47f537ad4cb1649e79c9ccaa62ee51016771421ac05",
+    "edits": [
+      [
+        75,
+        1,
+        [
+          "      have h5 := DifferentiableAt.finsetProd (f := fun ρ z => (φ ρ z) ^ (m ρ)) (fun ρ hρ => (hφd ρ hρ).pow _)\n"
+        ]
+      ],
+      [
+        77,
+        1,
+        [
+          "  rw [show (fun z => (∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) * h z) =\n",
+          "      (fun z => ∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) * h from rfl,\n",
+          "    logDeriv_mul (f := fun z => ∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) (g := h) (x := s) hP hh hPd hhd]\n"
+        ]
+      ],
+      [
+        81,
+        1,
+        [
+          "  rw [show (fun z => ∏ ρ ∈ Z, (φ ρ z) ^ (m ρ)) = ∏ ρ ∈ Z, fun z => (φ ρ z) ^ (m ρ) from by\n",
+          "    funext z; rw [Finset.prod_apply], h6]\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/NormSubCtrSq.lean": {
+    "source": "c6879eb33c44922a41f74624e8426682405ffe22a91c4ba63b81e2be1ceffdb6",
+    "result": "09cfdf313b8d59420ef97a93f54477e92deff6ec582234636700de8f9cfe44c8"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/PerronGlue.lean": {
+    "source": "0355e558e3e385f9e76be658dd2569bb50a7f1989265d3e4532e5a2bda463ebc",
+    "result": "fc1433848b1fb2cc9c0032d54e75a9d08b1f09e22536e488e471abad4f349ebd"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/PerronKernelA.lean": {
+    "source": "b82be7cc7cd3c277bc485d1108641c64536ea661ebee12c3bb8761f281df336c",
+    "result": "e31feac712b2488540556c8e4de82fc4735ed7944323ae35b24c15978cd2f280"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/PerronKernelB.lean": {
+    "source": "ec20961c13711f0eaec390fddd81330befb3e7ade237d1428564951076a4e634",
+    "result": "c5b93e6d890904f335792978189db368cf5cbcf9c0794bd4e87b4bbd94f279db"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/PerronLOf.lean": {
+    "source": "dd1634934924a847b5458bb176dce99087c2cbe73884f0c525efa3e308bc63b7",
+    "result": "ab5a5315ee37e7d24dff48f27efc8d9336e0ae8fbcdfbf3f3bc8891757c98842",
+    "edits": [
+      [
+        20,
+        1,
+        [
+          "    have hopen : IsOpen {z : ℂ | 1 < z.re} := isOpen_lt continuous_const Complex.continuous_re\n",
+          "    filter_upwards [hopen.mem_nhds hs] with z hz\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/PerronSum.lean": {
+    "source": "4345e48dd7906dd99b3c526d24e2a020bad33fdf547a4fd90967a2b9a3170217",
+    "result": "040e491e00ebd0988fd378227be89b3acdcc3bf0557ae9e2d5ea381a844b2dda"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/PerronSumBound.lean": {
+    "source": "7d04c70df5ef8f4a61ec147e805f90f2945391120538acd3a3efaa34438addeb",
+    "result": "1e5d4b4542fc5b8eadc4de6019b1d9d5183cdc4481588ce3a0262a5d72b6861a"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/PerronTruncOf.lean": {
+    "source": "d352081bb1389cce7f768ef6f15d3bef00054ec1826f6de59923be1fcbbc0167",
+    "result": "972cbba16b6f3b75aeeec01423eaa690c550d0ba68ab892c95652b9ab3be1c12"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/RectIntEqZeroOfDifferentiableOn.lean": {
+    "source": "6a4945c288ea238ebde2f54bdaa1123f31bf6c6a6a16d513b2906d4dbc4da006",
+    "result": "5067029cebb65626fdc77467e7e2daf29a0f647c990bcfe0c965fb8537974501"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/RectInv.lean": {
+    "source": "e86102e79b4320f02ddded40917fd49957ae68df868fbd066d78436de6edbe17",
+    "result": "466527a9e1251e2d4956e148eb36e72d52fac875271eedef3e0073fb74da8b93"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/RectProofs.lean": {
+    "source": "89e3cd83c825dde4ed5dca5b499d5f658a1dd1211897d5c9a9ef8061d6e365f3",
+    "result": "bf13187b34c49a021fb8291adc165933fa0fc3c44bd3f697888695bddcd352c4"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/RegZero.lean": {
+    "source": "4ad5991b8053a9bada5f07a6cea045cdba6e0929107d0b715f617929b69923c1",
+    "result": "a4c9ebf8e87e097a7d186f875cf38089d43328da793c92e3168126a62de366a2",
+    "edits": [
+      [
+        110,
+        1,
+        [
+          "      tendsto_finsetSum _ fun ρ hρ => tendsto_const_nhds.add\n"
+        ]
+      ],
+      [
+        125,
+        1,
+        [
+          "      tendsto_finsetSum _ fun ρ hρ => tendsto_const_nhds.div (hofR.sub_const ρ) (by\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ExplicitFormula/ShiftBoundOf.lean": {
+    "source": "84a40cff5efb3888c911ab13bb38fa08cadaf75a87e40d7e5f1cd277ee8300fa",
+    "result": "bc44bff7397b9ed2a14cbdfc8a6d49c42e325727088e4fd34ce7f48ec2c628a4"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ZeroWindow/Assemble.lean": {
+    "source": "5ccdd34fe5a39737960c1029eb92fdec692019cba12c72c0b5afa5a6bed4b3e2",
+    "result": "b7dbd67369b951dd8226f07cb4b8e26c985c265f2f8142d49d2de8d654951d31"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ZeroWindow/FinsumMemLeFinsumMem.lean": {
+    "source": "ad2326e0fe944afc6d29d1b65c3eb55bbbd0d5837e7de3749cc08ee65abf068c",
+    "result": "c1a7f4bccfaab751ad83c8df615dbf3e3473ebfd113f7c8058d2516cc2f0411c"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ZeroWindow/Jensen.lean": {
+    "source": "e1de88c838bd1b8ea3bbdd55fb9ca54877a36cb458aee905df623b9c5bee52d9",
+    "result": "89f0d83944740c7bbf712b2810c734ac273934632cb504fa61fc6b7c66078727",
+    "edits": [
+      [
+        60,
+        1,
+        [
+          "  have hJ := AnalyticOnNhd.circleAverage_log_norm (c := c) (R := 19 / 10) hf' hfc\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ZeroWindow/RightChi.lean": {
+    "source": "e84028f9663f10db566ad97de717bf4cc9e5260aedf57829d0b12684e5910260",
+    "result": "c4a32472ca4ddbe12159f26f5e4fc9e6d8fef0685830ae875989fa15ef5619aa"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ZeroWindow/RightHalfWith.lean": {
+    "source": "21f6803fde8204a12cb31f43fc2c9d7bbe1e972a22c713afc756a783d228ce41",
+    "result": "4c86e858eded89dc10bd7dc2d45aaac761f2a1fd6e9cf6afddc8952f70b78765"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ZeroWindow/RightOne.lean": {
+    "source": "db3fe597166b25461c5d83a9c610733f87f8cc1954d55d4d61272d6875ab1245",
+    "result": "82011d59094620349385490a799c839ad65445ab12d6355dd2444b0d7a203e40"
+  },
+  "Formalism/PeriodIntegrals/UnitaryGroupMassFormula/ZeroWindow/Transfer.lean": {
+    "source": "0c661ec40fbb8565bacac8cbb7da22acc0be7a42cfc4c3d82ee625696cdd60aa",
+    "result": "9aa9f41ac3aa1d1d5e61a12f64a4fd64d8cbb1a818c49d7d56f770318640d4c4",
+    "edits": [
+      [
+        47,
+        1,
+        [
+          "  have h1 : IsOpen {s : ℂ | 0 < s.re} := isOpen_lt continuous_const Complex.continuous_re\n",
+          "  have h2 : IsOpen {s : ℂ | s.re < 1} := isOpen_lt Complex.continuous_re continuous_const\n",
+          "  exact h1.inter h2\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/PeriodIntegrals/ZerosWindow.lean": {
+    "source": "191302e250d53e5c93ade37455589671ec98a3a4fb77a486b646287a28c5938b",
+    "result": "d56c516db2fb2ff2311d4efa0e286663fa72f031f773fee72c68dc97449e77bc"
+  },
+  "Formalism/PeriodIntegrals/ZerosWindowIn.lean": {
+    "source": "cba9e0c1f790b71660fa4cc677589bed864801f19ce256cfdcd0dffd430988f9",
+    "result": "317461974aa8e0e1cbd52c345a376d8953f1ff63e284f24924e9bc7f67f36ac5"
+  },
+  "Formalism/ProductFormula/StatementOCCM.lean": {
+    "source": "4a067bf15eb312c9c575dc12a2b075c7fa0d7eade8b89c0d33ca8cd896e04fc1",
+    "result": "c6e66b18572bd2f95d3de827bbd660cdf183472105fa8f11467d68ae245460ab"
+  },
+  "Formalism/Statement.lean": {
+    "source": "ae9733a3faa3c29aaff14c34b886081a05ca9849a50ebabcbd3a2c9df5101482",
+    "result": "62509d7cbd54991673fe7cd57fa4ba4f16350550533418cc8dabcd3beb051208"
+  },
+  "Formalism/StatementCM.lean": {
+    "source": "34b777490bcd150acd710d51293b810083e53eeb71f0f7b06b48846a93524d32",
+    "result": "5fd6271f73d8c712ec5a81143dbf5e6bb56a083be07dfd52bcbe8748384cf625"
+  },
+  "Formalism/StatementFL.lean": {
+    "source": "a8d866d97246f234ea6f2fc8aa53eb2ed3aef91eb430ca1a43227bb16fb212ea",
+    "result": "edcc199047b29148360b5adb69862288732be4c01587fde0827a4fffbbd45e32"
+  },
+  "Formalism/StatementOC.lean": {
+    "source": "0249562a8b70df61856f6fdce16afdf17fbe88c9945af4231700503d11027f8a",
+    "result": "a54ca7b3443b29db0e9308b45633dd6bf2828185dc58b6504214cebe0923906c"
+  },
+  "Formalism/StatementU.lean": {
+    "source": "8f3f0e446fc494188419e861738af0061a00019b0efbfa8dea63a4c54cd1fd9e",
+    "result": "bc2bc2842f09231d45207863e906811699174d2573d95159f6809604cb92c1fd"
+  },
+  "Formalism/TwistFamilyExistence/Statement.lean": {
+    "source": "8dbd66a4578ec0180ac816983bab473eacfed70d8d43c8bf2299a4f7fe32a7c1",
+    "result": "a8219691f6160a281ff39ab0714ec1ffeb61f140ec1a03e49574391ea94d5226"
+  },
+  "Formalism/ZeroFreeRegion/SmallHeightLogDeriv.lean": {
+    "source": "e7365d4e4f5d41c2112998a82038afb454e31454ffb65b75721a424488999cc1",
+    "result": "4cae37696db5ac574836ab9650992a2ac233e6f4fa5ce0b96cb783ea79a77dd5"
+  },
+  "Formalism/ZeroFreeRegion/Statement.lean": {
+    "source": "493eb881ee2f3ca5d041c2326fcdac11634d91e28c64dabc492e731c4745d785",
+    "result": "cae711644870e7625fecac71152ff64d6588342e299f1c5666bb6b3cb012c21c"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/DzDifferentiableOn.lean": {
+    "source": "4a0699732db0ddcdd91537ee58fae61bdc228052258f50cd35460c435a756827",
+    "result": "0f130372346ffdc628db33560aab3734cef096d1ec72bb1440ace97bebb51d82"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LandauLocalOf.lean": {
+    "source": "69e193fea77869a85e01187503d43df9e3b1fef42512e2a5c33d3d82be26e36a",
+    "result": "a92ee9386275dc62c5ab50ff19b19b3d1a5565cd4d250540f22ae3a4d7d4b5e3",
+    "edits": [
+      [
+        86,
+        1,
+        [
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => pow_nonneg (norm_nonneg _) _) ?_\n"
+        ]
+      ],
+      [
+        94,
+        1,
+        [
+          "    refine Finset.prod_le_prod₀ (fun ρ _ => pow_nonneg (by linarith) _) ?_\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LogDerivBound.lean": {
+    "source": "31607eeeb241b21f7b7c906f696ad2d8ab8e2b6ed1601ebf5758596e209d3924",
+    "result": "7d2756074a9d046bc01573ddb2fd04a3f1cdc256b71b11eab13f773fbe1ec290"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LogDerivRight.lean": {
+    "source": "eef7a9d5e7e1ed4bb1f99d100e9161054c9b7fe6c8265b35b61ac0c596077190",
+    "result": "c690c7e0ae52e5f18f12dae56f7586eeabdd1c98bbdf900fd4de7c01fc85adad"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/NormCpowSubLePoint.lean": {
+    "source": "6db6866c4f9995a0670e02331299149db2b66484a3f92c422638c8d75608c4ec",
+    "result": "437530ee11c733218c52c8bb57f5101c2a2865e7046a2712a5e1f6f1ed358571"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/NormLogDerivLeLamF.lean": {
+    "source": "f923e81d87bc69edf0906d87f671a971bfd8e9bc9051f1fee16212b575a741cf",
+    "result": "3f50d019020bf219ef348aea94348bf10ce8d8efd8a92ad01436f62cd2c1300e"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/RiemannZetaOneEqOneSubOfRePos.lean": {
+    "source": "8b209c2a6ba51a44e68050de04b9ab23ad667350deaa0a0d8221f4c3ec7abfa4",
+    "result": "b27feb554a32b15cd56a0ea6e382cf124525278a51056ec2fe7b8ee380992449"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZeroFactor.lean": {
+    "source": "9fca8780e5bfeef3bf3a851c95396a9608bc0a823b46d305b816988581ddf2e0",
+    "result": "d9b1904b3ceb5d23e973a7486de342dc8abeb300edeb97af4e0284cf73b3df0c"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZetaGrowth.lean": {
+    "source": "8c778748601e610275726fffe9ee67c768e82e4f970961a2ecfd67c906ba00dc",
+    "result": "5492a13c6f13949ba883987cb415836922c31599e9051279d4da9154613e65c2"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZetaInvBound.lean": {
+    "source": "952d891c2fdf5ab9212cc8cec5b259ec4042d6a665fc3bca0ec06697e39ff9ee",
+    "result": "33ab31d263d8254d1b6bc488301ca2b9f2badb040a9fc2f6e056758127633ee0"
+  },
+  "Formalism/ZetaNonvanishingChebyshevWeights.lean": {
+    "source": "33f02f0a9087db6afe706c46a634b6b62ace5e38fc9e6d545065395cc93cff96",
+    "result": "82233182996d87c4041a08d9c23123a66eaf3b800dd3c8aee90cb0a3aa8ab426"
+  },
+  "Formalism/ZetaNonvanishingGeneralWeights.lean": {
+    "source": "575de9dabb38e714e34ad0b374cbcde69c0f85e887f832c8830b26caa4fc2791",
+    "result": "1c4d3a49722dcad9435d1257be94d1cf8e4491f06d8489cee2e12176c06e2840"
+  }
+}

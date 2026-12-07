@@ -17,5 +17,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+      - run: python3 scripts/prepare_upstream.py
       - uses: leanprover/lean-action@v1
+      - run: lake env lean CheckPaper1.lean
       - uses: leanprover-community/docgen-action@v1

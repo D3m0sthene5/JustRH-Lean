@@ -1,1 +1,4 @@
 /.lake
+
+# Reproduced from the pinned Alpöge–Claude sources by scripts/prepare_upstream.py.
+/JustRHLean/Upstream/

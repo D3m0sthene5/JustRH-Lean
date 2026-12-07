@@ -1,2 +1,3 @@
 import JustRHLean.Accounting
-import JustRHLean.Criterion
+import JustRHLean.ArithmeticBound
+import JustRHLean.TrivialDecay
